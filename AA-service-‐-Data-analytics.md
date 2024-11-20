@@ -1,1 +1,0 @@
-Welcome to AA service - Data analytics. This documentation gathers all the codes and documentations around data analyses within AA service.
