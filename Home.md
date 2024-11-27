@@ -28,6 +28,7 @@ It is intended for Data and IM who would like to perform analyses about Anticipa
    >   - `Setup`: requirements: packages, python version, etc.
    > - `How to run the code`:
    >   - step by step e.g. how to call the main function, how to run
+3. Add label `aa` to this repo to mark it belong to AA.
  
    See example: [rodekruis/GloFAS-river-depth-analysis](https://github.com/rodekruis/GloFAS-river-depth-analysis)
  
