@@ -28,9 +28,9 @@ It is intended for Data and IM who would like to perform analyses about Anticipa
    >   - `Setup`: requirements: packages, python version, etc.
    > - `How to run the code`:
    >   - step by step e.g. how to call the main function, how to run
-3. Add label `aa` to this repo to mark it belong to AA.
+3. Add label `aa` to this repo to mark it belong to AA, see [instruction](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics).
  
-   See example: [rodekruis/GloFAS-river-depth-analysis](https://github.com/rodekruis/GloFAS-river-depth-analysis)
+See example: [rodekruis/GloFAS-river-depth-analysis](https://github.com/rodekruis/GloFAS-river-depth-analysis)
  
 **Step 2:** Link the code in AA-services-data-analytics Wiki
 1. In `Pages` panel on the right, find the page (service) where your analysis fall under
@@ -40,6 +40,7 @@ It is intended for Data and IM who would like to perform analyses about Anticipa
    >   - `Overview`: paste the introduction of the repo
    >   - `Contact`: paste the contact details in the introduction of the repo
 
-   See example: [Forecast systems skill assessment · rodekruis/AA-services-data-analytics Wiki](https://github.com/rodekruis/AA-services-data-analytics/wiki/Forecast-systems-skill-assessment)
+See example: [Forecast systems skill assessment · rodekruis/AA-services-data-analytics Wiki](https://github.com/rodekruis/AA-services-data-analytics/wiki/Forecast-systems-skill-assessment)
 
-Need helps? Contact AA Data Specialist 
+
+## Need helps? Contact AA Data Specialist!
