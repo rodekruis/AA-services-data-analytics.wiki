@@ -26,8 +26,7 @@ Code repository: [GFM-flood-impact-estimation](https://github.com/rodekruis/GFM-
 Overview: This repository provides a workflow to estimate and compare flood exposure across multiple datasets using flood extents from the Global Flood Monitoring (GFM) product ([GFM Wiki](https://extwiki.eodc.eu/en/GFM)). The workflow can be executed for individual flood events, defined by an administrative boundary (AOI – Area of Interest). This boundary is used to mask the flood extent.
 
 The main script calculates:
-
-Number of people exposed to the flood
-Number of buildings located within the flooded area
+- Number of people exposed to the flood  
+- Number of buildings located within the flooded area
 
 Contact: [maaikeuijtt](https://github.com/maaikeuijtt)
