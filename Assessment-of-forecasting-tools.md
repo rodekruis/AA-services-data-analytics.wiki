@@ -18,3 +18,16 @@ Overview: This repository contains scripts that together perform an analysis of 
 For downloading (continuous real-time) Google FloodHub data going back to July 2024, see the subrepo: https://github.com/valentijn7/GoogleFloodHub-data-extractor.
 
 Contact: [valentijn7](https://github.com/valentijn7), [ERKuipers](https://github.com/ERKuipers)
+
+## GFM flood impact estimation
+
+Code repository: [GFM-flood-impact-estimation](https://github.com/rodekruis/GFM-flood-impact-estimation)
+
+Overview: This repository provides a workflow to estimate and compare flood exposure across multiple datasets using flood extents from the Global Flood Monitoring (GFM) product ([GFM Wiki](https://extwiki.eodc.eu/en/GFM)). The workflow can be executed for individual flood events, defined by an administrative boundary (AOI – Area of Interest). This boundary is used to mask the flood extent.
+
+The main script calculates:
+
+Number of people exposed to the flood
+Number of buildings located within the flooded area
+
+Contact: [maaikeuijtt](https://github.com/maaikeuijtt)
