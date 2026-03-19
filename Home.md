@@ -10,7 +10,8 @@ It is intended for Data and IM who would like to perform analyses about Anticipa
 
 ## Table of Content
 * [Assessment of forecasting tools](https://github.com/rodekruis/AA-services-data-analytics/wiki/Assessment-of-forecasting-tools)
-* [Risk assessment and intervention area mapping](https://github.com/rodekruis/AA-services-data-analytics/wiki/Risk-assessment-and-intervention-area-mapping)
+* [Automation of monitoring trigger levels](https://github.com/rodekruis/AA-services-data-analytics/wiki/Automation-of-monitoring-trigger-levels)
+* 
 
 ## How to Contribute
 **Step 1:** Document in your own repository
