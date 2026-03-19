@@ -9,7 +9,7 @@ It is intended for Data and IM who would like to perform analyses about Anticipa
 **Editor:** AA Data Specialist will refine the documentation to ensure its consistency
 
 ## Table of Content
-* [Forecast systems skill assessment](https://github.com/rodekruis/AA-services-data-analytics/wiki/Forecast-systems-skill-assessment)
+* [Assessment of forecasting tools](https://github.com/rodekruis/AA-services-data-analytics/wiki/Assessment-of-forecasting-tools)
 * [Risk assessment and intervention area mapping](https://github.com/rodekruis/AA-services-data-analytics/wiki/Risk-assessment-and-intervention-area-mapping)
 
 ## How to Contribute
