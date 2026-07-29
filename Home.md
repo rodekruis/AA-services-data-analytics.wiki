@@ -13,6 +13,7 @@ It is intended for Data and IM who would like to perform analyses about Anticipa
 * [Assessment of forecasting tools](https://github.com/rodekruis/AA-services-data-analytics/wiki/Assessment-of-forecasting-tools)
 * [Automation of monitoring trigger levels](https://github.com/rodekruis/AA-services-data-analytics/wiki/Automation-of-monitoring-trigger-levels)
 * [Multi-hazard-risk-assessment](https://github.com/rodekruis/AA-services-data-analytics/wiki/Multi-hazard-risk-assessment)
+* [Handbook for Risk assessment workflows](https://handbook.climaax.eu/notebooks/workflows_how_to.html)
 
 ## How to Contribute
 **Step 1:** Document in your own repository
