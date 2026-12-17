@@ -14,6 +14,7 @@ It is intended for Data and IM who would like to perform analyses about Anticipa
 * [Automation of monitoring trigger levels](https://github.com/rodekruis/AA-services-data-analytics/wiki/Automation-of-monitoring-trigger-levels)
 * [Multi-hazard-risk-assessment](https://github.com/rodekruis/AA-services-data-analytics/wiki/Multi-hazard-risk-assessment)
 * [Handbook for Risk assessment workflows](https://github.com/rodekruis/AA-services-data-analytics/wiki/Handbook-for-Risk-assessment-workflows)
+* [Exposure and Vulnerability Data Catalogue](https://github.com/rodekruis/AA-services-data-analytics/wiki/Exposure-and-Vulnerability-Data-Catalogue)
 
 ## How to Contribute
 **Step 1:** Document in your own repository
